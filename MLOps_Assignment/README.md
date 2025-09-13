@@ -1,13 +1,12 @@
-# ⚡ For Q3, CPU Usage Prediction with DVC + MLflow
+# MLOps Project: CPU Usage Prediction with DVC and MLflow
 
-This project demonstrates an **end-to-end MLOps pipeline** for predicting CPU usage using machine learning models.  
-It uses **DVC** for reproducible pipelines and data versioning, and **MLflow** for experiment tracking & model management.
+This repository showcases a complete **end-to-end MLOps pipeline** designed for predicting system CPU usage. It leverages **DVC** for data versioning and creating reproducible ML pipelines, and **MLflow** for comprehensive experiment tracking and model management.
 
 ---
 
-## 🔧 1. Environment Setup
+## 🔧 1. Setting Up Your Environment
 
-Install dependencies:
+First, install the required Python libraries:
 ```bash
 pip install dvc[all] mlflow scikit-learn xgboost optuna matplotlib seaborn shap
 # Optional: For neural networks
